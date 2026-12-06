@@ -1,5 +1,7 @@
 # Computational Verification Archive: $C(24,13,3) = C(26,14,3) = C(28,15,3) = C(30,16,3) = 13$
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24888077.svg)](https://doi.org/10.5281/zenodo.24888077)
+
 This self-contained archival release supplies the complete, independently audited, and live-replayed computational proofs establishing the four previously open La Jolla Covering Repository (LJCR) `12–13` exact values in the even-point triple-covering family $C(2k-2, k, 3)$:
 
 $$
