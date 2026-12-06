@@ -1,0 +1,17 @@
+13 distinct? True all block sizes? {14} triple coverage histogram {1: 1377, 2: 487, 3: 604, 4: 112, 5: 9, 6: 1, 7: 10}
+4 saturated OK
+{
+  anchors: 3780,
+  profiles: 20928,
+  supportLoss: 3328,
+  subsetLoad: 960,
+  excessLoad: 960
+}
+three-pair replay: 960 completed cases, 2,347,120 visits, no witness/cutoff
+[
+  { result: 'empty', nodes: 88808, depth: 11 },
+  { result: 'empty', nodes: 215457, depth: 12 },
+  { result: 'empty', nodes: 39415, depth: 11 },
+  { result: 'empty', nodes: 73406, depth: 12 },
+  { result: 'empty', nodes: 37671, depth: 10 }
+]

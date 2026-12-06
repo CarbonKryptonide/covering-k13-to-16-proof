@@ -1,0 +1,47 @@
+systems 23
+closed roots 11
+Upper triple multiplicities {1: 971, 2: 527, 3: 434, 4: 81, 5: 2, 6: 6, 7: 3}
+('./verify', 1) system 1 q 1 nodes 28011923 completions 0 seconds 79.815
+('./verify', 2) system 2 q 1 nodes 22290860 completions 0 seconds 61.537
+('./verify', 3) system 3 q 2 nodes 998796 completions 0 seconds 2.764
+('./verify', 4) system 4 q 2 nodes 940970 completions 0 seconds 3.683
+('./verify', 5) system 5 q 2 nodes 3397866 completions 0 seconds 12.369
+('./verify', 6) system 6 q 2 nodes 3007821 completions 0 seconds 10.151
+('./verify', 7) system 7 q 2 nodes 3173565 completions 0 seconds 10.900
+('./verify', 8) system 8 q 2 nodes 3006102 completions 0 seconds 11.449
+('./verify', 9) system 9 q 2 nodes 1750833 completions 0 seconds 6.446
+('./verify', 10) system 10 q 2 nodes 1675256 completions 0 seconds 4.724
+('./verify', 11) system 11 q 2 nodes 798533 completions 0 seconds 2.583
+('./verify', 12) system 12 q 2 nodes 1576034 completions 0 seconds 5.352
+('./verify', 13) system 13 q 2 nodes 1000321 completions 0 seconds 2.901
+('./verify', 14) system 14 q 2 nodes 4908999 completions 0 seconds 17.769
+('./verify', 15) system 15 q 2 nodes 3732376 completions 0 seconds 13.902
+('./verify', 16) system 16 q 2 nodes 2156146 completions 0 seconds 6.599
+('./verify', 17) system 17 q 2 nodes 2031893 completions 0 seconds 6.684
+('./verify', 18) system 18 q 2 nodes 2436419 completions 0 seconds 8.260
+('./verify', 19) system 19 q 2 nodes 3492899 completions 0 seconds 14.086
+('./verify', 20) system 20 q 2 nodes 2498407 completions 0 seconds 8.255
+('./verify', 21) system 21 q 2 nodes 2025998 completions 0 seconds 6.958
+('./verify', 22) system 22 q 2 nodes 2317657 completions 0 seconds 7.384
+('./verify', 23) system 23 q 2 nodes 1816066 completions 0 seconds 5.740
+('./rows', 1, 4) q 1 b 4 b2 0 systems 1 interval 0 100000 nodes 0 0 1 9 248 7539 175241 2035213 7943921 7401178 2382935 743162 358799 589948 422295 138669 16640 4277 780 88 0 0 0 0 0 witness 0 seconds 48.229
+('./rows', 1, 5) q 1 b 5 b2 0 systems 1 interval 0 100000 nodes 0 0 1 8 200 6343 167497 2125132 8020831 5177628 816577 132534 37096 18005 44135 30159 2881 51 0 0 0 0 0 0 0 witness 0 seconds 40.211
+('./rows', 2, 4, 4) q 2 b 4 b2 4 systems 7 interval 0 100000 nodes 0 0 0 0 7 808 39200 735103 4453967 6832202 2528126 635418 197242 314985 144797 22151 405 0 0 0 0 0 0 0 0 witness 0 seconds 37.757
+('./rows', 2, 4, 5) q 2 b 4 b2 5 systems 7 interval 0 100000 nodes 0 0 0 0 7 776 38511 767908 4651372 5361699 1031559 131469 21033 6026 5367 1480 48 0 0 0 0 0 0 0 0 witness 0 seconds 31.757
+('./rows', 2, 5, 5) q 2 b 5 b2 5 systems 7 interval 0 100000 nodes 0 0 0 0 7 695 35062 751728 4717147 4011839 428917 31685 4319 1306 611 481 0 0 0 0 0 0 0 0 0 witness 0 seconds 26.038
+('./rows', 0, 1) q 0 b 1 b2 0 systems 1 interval 0 100000 nodes 0 0 1 1 9 151 3988 73446 628599 1876046 1843532 1270466 909603 2893615 6138250 7215579 2175115 271565 24509 3795 1425 825 315 0 0 witness 0 seconds 16.961
+('./rows', 0, 2) q 0 b 2 b2 0 systems 1 interval 0 100000 nodes 0 0 0 1 17 331 6297 64371 228107 214893 83574 32833 10597 3500 671 239 23 0 0 0 0 0 0 0 0 witness 0 seconds 1.087
+('./rows', 0, 3) q 0 b 3 b2 0 systems 1 interval 0 100000 nodes 0 0 0 0 1 26 699 9844 39529 28938 3529 140 8 0 0 0 0 0 0 0 0 0 0 0 0 witness 0 seconds 0.143
+('./rows', 0, 4) q 0 b 4 b2 0 systems 1 interval 0 100000 nodes 0 0 0 0 1 60 1668 18362 61395 53403 21280 9729 5144 6562 2925 1080 60 36 0 0 0 0 0 0 0 witness 0 seconds 0.283
+('./rows', 0, 5) q 0 b 5 b2 0 systems 1 interval 0 100000 nodes 0 0 0 0 1 60 1727 19777 67704 60074 24385 11078 5865 7474 3309 1185 63 36 0 0 0 0 0 0 0 witness 0 seconds 0.320
+('./rows', 0, 6) q 0 b 6 b2 0 systems 1 interval 0 100000 nodes 0 0 0 0 1 60 1898 23059 80688 73372 30665 14126 7832 10336 4682 1772 108 72 0 0 0 0 0 0 0 witness 0 seconds 0.381
+('./rows', 0, 7) q 0 b 7 b2 0 systems 1 interval 0 100000 nodes 0 0 0 0 1 60 1814 23211 90573 89809 36555 15892 8984 11992 4671 1658 137 0 0 0 0 0 0 0 0 witness 0 seconds 0.457
+('./rows', 0, 8) q 0 b 8 b2 0 systems 1 interval 0 100000 nodes 0 0 0 0 1 60 1828 23395 91011 90591 36941 15941 8996 11997 4674 1659 137 0 0 0 0 0 0 0 0 witness 0 seconds 0.448
+('./rows', 0, 9) q 0 b 9 b2 0 systems 1 interval 0 100000 nodes 0 0 0 0 1 60 1875 24907 98366 100901 41768 18659 10896 15072 5900 2057 178 0 0 0 0 0 0 0 0 witness 0 seconds 0.520
+('./rows', 0, 10) q 0 b 10 b2 0 systems 1 interval 0 100000 nodes 0 0 0 0 1 26 616 7773 30733 26145 4952 172 8 0 0 0 0 0 0 0 0 0 0 0 0 witness 0 seconds 0.118
+('./rows', 0, 11) q 0 b 11 b2 0 systems 1 interval 0 100000 nodes 0 0 0 0 1 16 268 3935 15976 5894 104 0 0 0 0 0 0 0 0 0 0 0 0 0 0 witness 0 seconds 0.053
+('./many', 3) q 3 matrices 2 endpoint systems 11836 eligible 11836 completion nodes 2726746 completions 0 seconds 4.277
+('./many', 4) q 4 matrices 32 endpoint systems 553381 eligible 522017 completion nodes 2529593 completions 0 seconds 4.584
+('./many', 5) q 5 matrices 2048 endpoint systems 1817120 eligible 1284336 completion nodes 1698600 completions 0 seconds 3.340
+('./many', 6) q 6 matrices 524288 endpoint systems 7610 eligible 120 completion nodes 120 completions 0 seconds 0.098
+PASS 43 complete jobs; total wall seconds 86.245

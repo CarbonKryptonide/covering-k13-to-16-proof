@@ -1,0 +1,13 @@
+L=12 T=0 prefix=1,0,0,0,0,0,0,0,0,0,0, leaves=1 nodes=745038 witness=0 cutoff=0
+L=12 T=1 prefix=1,4,0,0,0,0,0,0,0,0,0, leaves=4 nodes=5977 witness=0 cutoff=0
+L=12 T=2 prefix=1,4,30,0,0,0,0,0,0,0,0, leaves=30 nodes=210 witness=0 cutoff=0
+L=13 T=0 prefix=1,0,0,0,0,0,0,0,0,0,0, leaves=1 nodes=710482 witness=0 cutoff=0
+L=13 T=1 prefix=1,4,0,0,0,0,0,0,0,0,0, leaves=4 nodes=5720 witness=0 cutoff=0
+L=13 T=2 prefix=1,4,11,0,0,0,0,0,0,0,0, leaves=11 nodes=175 witness=0 cutoff=0
+L=12 half=3,3, gen=2875 leaves=0 dfs=0 witness=0 cutoff=0
+L=12 half=1,3, gen=1729 leaves=92 dfs=652 witness=0 cutoff=0
+L=12 half=1,4, gen=82780 leaves=5 dfs=29 witness=0 cutoff=0
+L=12 half=1,5, gen=533482 leaves=0 dfs=0 witness=0 cutoff=0
+L=13 half=1,1,3, gen=5231 leaves=0 dfs=0 witness=0 cutoff=0
+L=13 half=1,1,4, gen=50621 leaves=0 dfs=0 witness=0 cutoff=0
+L=12 T=2 prefix=1,1,1,0,0,0,0,0,0,0,0, leaves=1 nodes=238011 witness=0 cutoff=0

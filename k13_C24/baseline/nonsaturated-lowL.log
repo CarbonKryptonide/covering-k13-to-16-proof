@@ -1,0 +1,8 @@
+L=12 T=3 prefix=1,1,1,2,0,0,0,0,0,0,0, leaves=2 nodes=1096016 witness=0 cutoff=0
+L=12 T=4 prefix=1,1,1,2,16,0,0,0,0,0,0, leaves=16 nodes=94218 witness=0 cutoff=0
+L=12 T=5 prefix=1,1,1,2,16,143,0,0,0,0,0, leaves=143 nodes=19863 witness=0 cutoff=0
+L=12 T=6 prefix=1,1,1,2,16,143,504,0,0,0,0, leaves=504 nodes=1008 witness=0 cutoff=0
+L=13 T=3 prefix=1,1,1,2,0,0,0,0,0,0,0, leaves=2 nodes=500483 witness=0 cutoff=0
+L=13 T=4 prefix=1,1,1,2,5,0,0,0,0,0,0, leaves=5 nodes=20396 witness=0 cutoff=0
+L=13 T=5 prefix=1,1,1,2,5,0,0,0,0,0,0, leaves=0 nodes=0 witness=0 cutoff=0
+L=13 T=6 prefix=1,1,1,2,5,0,0,0,0,0,0, leaves=0 nodes=0 witness=0 cutoff=0

@@ -1,0 +1,4 @@
+{'splits': 40, 'column load impossible': 15, 'side excess impossible': 4, 'side has no mask': 21}
+real 0.21
+user 0.19
+sys 0.00

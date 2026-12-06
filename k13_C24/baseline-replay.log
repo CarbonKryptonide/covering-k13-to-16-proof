@@ -1,0 +1,24 @@
+13 distinct blocks of size 13; all 2,024 triples covered
+{ free: 19, matrices: 524288, passes: 9986 }
+{ filtered: 9986, eligibleMin: 0, eligibleMax: 4, leaves: 52466 }
+systems 1817120 feasible-types 1284336 nodes 10495285 max 11800 witnesses 0
+switching classes 32 endpoint systems 553381 eligible 522017 nodes 14262036 cutoffs 0 witness 0
+switching classes 2 endpoint systems 4035 eligible 4035 nodes 5019205 cutoffs 0 witness 0
+catalog 12960 reps 28 compatible mixed prefixes 96 searches 0 nodes 0 no witness
+33 nonsaturated twin inventories complete
+L=12 T=0 prefix=1,0,0,0,0,0,0,0,0,0,0, leaves=1 nodes=745038 witness=0 cutoff=0
+L=12 T=1 prefix=1,4,0,0,0,0,0,0,0,0,0, leaves=4 nodes=5977 witness=0 cutoff=0
+L=12 T=2 prefix=1,4,30,0,0,0,0,0,0,0,0, leaves=30 nodes=210 witness=0 cutoff=0
+L=13 T=0 prefix=1,0,0,0,0,0,0,0,0,0,0, leaves=1 nodes=710482 witness=0 cutoff=0
+L=13 T=1 prefix=1,4,0,0,0,0,0,0,0,0,0, leaves=4 nodes=5720 witness=0 cutoff=0
+L=13 T=2 prefix=1,4,11,0,0,0,0,0,0,0,0, leaves=11 nodes=175 witness=0 cutoff=0
+L=12 half=3,3, gen=2875 leaves=0 dfs=0 witness=0 cutoff=0
+L=12 half=1,3, gen=1729 leaves=92 dfs=652 witness=0 cutoff=0
+L=12 half=1,4, gen=82780 leaves=5 dfs=29 witness=0 cutoff=0
+L=12 half=1,5, gen=533482 leaves=0 dfs=0 witness=0 cutoff=0
+L=13 half=1,1,3, gen=5231 leaves=0 dfs=0 witness=0 cutoff=0
+L=13 half=1,1,4, gen=50621 leaves=0 dfs=0 witness=0 cutoff=0
+L=12 T=2 prefix=1,1,1,0,0,0,0,0,0,0,0, leaves=1 nodes=238011 witness=0 cutoff=0
+real 77.93
+user 70.43
+sys 3.30

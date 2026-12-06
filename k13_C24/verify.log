@@ -1,0 +1,47 @@
+system 1 q 1 nodes 28011923 completions 0
+seconds 77.28608086999998
+system 2 q 1 nodes 22290860 completions 0
+seconds 60.559854573999985
+system 3 q 2 nodes 998796 completions 0
+seconds 3.534361848000003
+system 4 q 2 nodes 940970 completions 0
+seconds 3.4503573360000246
+system 5 q 2 nodes 3397866 completions 0
+seconds 12.29091685200001
+system 6 q 2 nodes 3007821 completions 0
+seconds 8.903053763000003
+system 7 q 2 nodes 3173565 completions 0
+seconds 11.75570202099999
+system 8 q 2 nodes 3006102 completions 0
+seconds 12.249219021999977
+system 9 q 2 nodes 1750833 completions 0
+seconds 5.186134906999996
+system 10 q 2 nodes 1675256 completions 0
+seconds 6.363373186999979
+system 11 q 2 nodes 798533 completions 0
+seconds 2.4766942990000302
+system 12 q 2 nodes 1576034 completions 0
+seconds 6.347942716999967
+system 13 q 2 nodes 1000321 completions 0
+seconds 2.7311731089999967
+system 14 q 2 nodes 4908999 completions 0
+seconds 19.341020413000024
+system 15 q 2 nodes 3732376 completions 0
+seconds 12.155989130000023
+system 16 q 2 nodes 2156146 completions 0
+seconds 5.798820302999957
+system 17 q 2 nodes 2031893 completions 0
+seconds 7.190957283999978
+system 18 q 2 nodes 2436419 completions 0
+seconds 6.464641886999971
+system 19 q 2 nodes 3492899 completions 0
+seconds 11.247761110999988
+system 20 q 2 nodes 2498407 completions 0
+seconds 8.836470480000003
+system 21 q 2 nodes 2025998 completions 0
+seconds 5.685111634999998
+system 22 q 2 nodes 2317657 completions 0
+seconds 5.825440356999991
+system 23 q 2 nodes 1816066 completions 0
+seconds 4.546208619000026
+wall seconds 77.34625430299997
